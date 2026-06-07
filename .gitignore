@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ENV/
+
+# Databases (Keep local data local!)
+*.db
+*.sqlite3
+
+# IDEs
+.cursor/
+.vscode/
